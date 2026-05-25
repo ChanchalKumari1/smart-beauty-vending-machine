@@ -1,84 +1,101 @@
-# smart-beauty-vending-machine
-A modern beauty retail experience powered by smart automation, real-time inventory tracking, and seamless digital payments. This project showcases how a beauty product vending machine can improve customer convenience while giving business owners full remote control over inventory, sales analytics, and machine management.
-<img width="429" height="673" alt="image" src="https://github.com/user-attachments/assets/90b38f55-b4a3-4902-ad6b-9478bda221a1" />
 
-Overview
-The Smart Beauty Product Vending Machine is designed for salons, malls, beauty studios, airports, and retail stores. Customers can instantly purchase skincare, cosmetics, lashes, lipsticks, perfumes, and wellness products through an interactive touch-based interface.
+# Smart Beauty Product Vending Machine
 
-This system supports:
-• Cashless payments (UPI, QR, NFC, Cards)
-• Real-time inventory monitoring
-• Cloud dashboard integration
-• Product recommendation system
-• Remote machine management
-• Multi-language support
-• OTA software updates
+A modern IoT-enabled beauty vending machine designed for salons, malls, beauty studios, and smart retail environments. This project focuses on automated cosmetic product dispensing, cashless payments, real-time inventory tracking, and remote machine management.
 
-Inspired by real-world smart vending deployments and modern vending management systems.
+---
 
-Features
-• Smart Product Selection
-Customers can browse beauty products through a touchscreen UI with product images, pricing, and recommendations.
+##  Features
+<img width="407" height="658" alt="image" src="https://github.com/user-attachments/assets/14845a97-09b2-40e0-bacb-8676584768f0" />
 
-• Cashless Payment Integration
-Supports:
-• UPI
-• QR payments
-• Debit/Credit Cards
-• NFC & Wallet Payments
 
-Real-Time Inventory Tracking
-•The system tracks product stock levels and sends low-stock alerts automatically.
+- Smart beauty product dispensing
+- Touchscreen user interface
+- QR & cashless payment integration
+- IoT-based remote monitoring
+- Real-time inventory tracking
+- Admin dashboard management
+- Cloud connectivity
+- Automated product management
+- Sales analytics system
+- Smart retail automation
 
-Remote Dashboard
-Operators can:
-• Monitor sales
-• Reboot machine remotely
-• Change pricing
-• Track machine health
-• Push OTA updates
-• Smart Notifications
+---
 
-Automatic alerts for:
-• Low inventory
-• Machine errors
-• Payment failures
-• Maintenance reminders
+##  Tech Stack
 
-Technologies Used
-• ESP32 / Raspberry Pi
-• Touchscreen Display
-• MDB Protocol
-• QR Payment API
-• Cloud Dashboard
-• REST APIs
-• Embedded Linux / Android
-• IoT Sensors
-• Firebase / MQTT
-• Node.js Backend
+- Next.js / React.js
+- Node.js + Express.js
+- MongoDB
+- Raspberry Pi / ESP32
+- MQTT Protocol
+- MDB Vending Protocol
+- REST APIs
+- Firebase / Cloud APIs
+- QR Payment Gateway
+- IoT Sensors & Controllers
 
-Hardware Components
-• ESP32 or Raspberry Pi Controller
-• Touchscreen Display
-• Coin/Bill Validator
-• QR Payment Scanner
-• Relay Modules
-• Product Dispensing Motors
-• Temperature Sensors
-• Power Supply Unit
-• Internet Connectivity Module
+---
 
-Why Smart Beauty Vending Machines?
-Smart vending systems reduce manual staff dependency while providing 24/7 product availability. Modern vending operators are increasingly adopting IoT-enabled systems with remote monitoring and predictive maintenance features.
+##  Hardware Components
 
-Businesses also benefit from:
-• Lower operational costs
-• Better customer engagement
-• Remote fleet management
-• Increased sales opportunities
-• Real-time analytics
-• Custom Development
+- Raspberry Pi / ESP32
+- Touchscreen Display
+- QR Scanner
+- Relay Modules
+- Dispensing Motors
+- Power Supply Unit
+- Inventory Sensors
+- Internet Connectivity Module
 
-Looking for fully branded and scalable vending solutions?
-Built for modern [customizable vending machines](https://digitalmonk.biz/custom-vending-machine-development/) with IoT automation, cashless payments, and remote monitoring.
+---
+
+##  Project Structure
+
+```bash
+/frontend
+/backend
+/admin-dashboard
+/payment-system
+/mqtt-service
+/vending-controller
+```
+
+---
+
+##  Applications
+
+- Beauty Studios
+- Cosmetic Stores
+- Shopping Malls
+- Smart Retail Stores
+- Airports
+- Hotels
+- Wellness Centers
+- Smart Salons
+
+---
+
+##  Smart Vending Solution
 https://youtu.be/VvWJjP4UT1w
+
+Built for modern [customizable vending machines](https://digitalmonk.biz/custom-vending-machine-development/) with IoT automation, cashless payments, and remote monitoring.
+
+---
+
+##  Future Improvements
+
+- AI product recommendations
+- Face recognition loyalty system
+- Voice assistant support
+- Predictive inventory analytics
+- Mobile app integration
+
+---
+
+##  Contributing
+
+Pull requests and feature suggestions are welcome.
+
+---
+
